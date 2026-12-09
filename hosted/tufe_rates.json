@@ -1,0 +1,192 @@
+{
+  "version": 5,
+  "updated_at": "2026-12-03",
+  "source_note": "TÜİK tarafından açıklanan TÜFE on iki aylık ortalamalara göre değişim oranları. renewal_month: uygulamanın yenileme ayı (YYYY-MM); oran bir önceki ayın TÜİK bültenindeki 12 aylık ortalamadır. 11 Haziran 2022 – 30 Haziran 2024 konut yenilemelerinde geçici yasal artış sınırı uygulanmıştır; bu uygulama o dönem için konut TÜFE hesabı üretmez. Resmî TÜİK uygulaması değildir.",
+  "rates": [
+    {
+      "renewal_month": "2024-01",
+      "rate_percent": 53.86,
+      "tuik_release_date": "2024-01-03"
+    },
+    {
+      "renewal_month": "2024-02",
+      "rate_percent": 54.72,
+      "tuik_release_date": "2024-02-05"
+    },
+    {
+      "renewal_month": "2024-03",
+      "rate_percent": 55.91,
+      "tuik_release_date": "2024-03-04"
+    },
+    {
+      "renewal_month": "2024-04",
+      "rate_percent": 57.5,
+      "tuik_release_date": "2024-04-03"
+    },
+    {
+      "renewal_month": "2024-05",
+      "rate_percent": 59.64,
+      "tuik_release_date": "2024-05-03"
+    },
+    {
+      "renewal_month": "2024-06",
+      "rate_percent": 62.51,
+      "tuik_release_date": "2024-06-03"
+    },
+    {
+      "renewal_month": "2024-07",
+      "rate_percent": 65.07,
+      "tuik_release_date": "2024-07-03"
+    },
+    {
+      "renewal_month": "2024-08",
+      "rate_percent": 65.93,
+      "tuik_release_date": "2024-08-05"
+    },
+    {
+      "renewal_month": "2024-09",
+      "rate_percent": 64.91,
+      "tuik_release_date": "2024-09-03"
+    },
+    {
+      "renewal_month": "2024-10",
+      "rate_percent": 63.47,
+      "tuik_release_date": "2024-10-03"
+    },
+    {
+      "renewal_month": "2024-11",
+      "rate_percent": 62.02,
+      "tuik_release_date": "2024-11-04"
+    },
+    {
+      "renewal_month": "2024-12",
+      "rate_percent": 60.45,
+      "tuik_release_date": "2024-12-03"
+    },
+    {
+      "renewal_month": "2025-01",
+      "rate_percent": 58.51,
+      "tuik_release_date": "2025-01-03"
+    },
+    {
+      "renewal_month": "2025-02",
+      "rate_percent": 56.35,
+      "tuik_release_date": "2025-02-03"
+    },
+    {
+      "renewal_month": "2025-03",
+      "rate_percent": 53.83,
+      "tuik_release_date": "2025-03-03"
+    },
+    {
+      "renewal_month": "2025-04",
+      "rate_percent": 51.26,
+      "tuik_release_date": "2025-04-03"
+    },
+    {
+      "renewal_month": "2025-05",
+      "rate_percent": 48.73,
+      "tuik_release_date": "2025-05-05"
+    },
+    {
+      "renewal_month": "2025-06",
+      "rate_percent": 45.8,
+      "tuik_release_date": "2025-06-03"
+    },
+    {
+      "renewal_month": "2025-07",
+      "rate_percent": 43.23,
+      "tuik_release_date": "2025-07-03"
+    },
+    {
+      "renewal_month": "2025-08",
+      "rate_percent": 41.13,
+      "tuik_release_date": "2025-08-04"
+    },
+    {
+      "renewal_month": "2025-09",
+      "rate_percent": 39.62,
+      "tuik_release_date": "2025-09-03"
+    },
+    {
+      "renewal_month": "2025-10",
+      "rate_percent": 38.36,
+      "tuik_release_date": "2025-10-03"
+    },
+    {
+      "renewal_month": "2025-11",
+      "rate_percent": 37.15,
+      "tuik_release_date": "2025-11-03"
+    },
+    {
+      "renewal_month": "2025-12",
+      "rate_percent": 35.91,
+      "tuik_release_date": "2025-12-03"
+    },
+    {
+      "renewal_month": "2026-01",
+      "rate_percent": 34.88,
+      "tuik_release_date": "2026-01-05"
+    },
+    {
+      "renewal_month": "2026-02",
+      "rate_percent": 33.98,
+      "tuik_release_date": "2026-02-03"
+    },
+    {
+      "renewal_month": "2026-03",
+      "rate_percent": 33.39,
+      "tuik_release_date": "2026-03-03"
+    },
+    {
+      "renewal_month": "2026-04",
+      "rate_percent": 32.82,
+      "tuik_release_date": "2026-04-03"
+    },
+    {
+      "renewal_month": "2026-05",
+      "rate_percent": 32.43,
+      "tuik_release_date": "2026-05-05"
+    },
+    {
+      "renewal_month": "2026-06",
+      "rate_percent": 32.24,
+      "tuik_release_date": "2026-06-03"
+    },
+    {
+      "renewal_month": "2026-07",
+      "rate_percent": 32.03,
+      "tuik_release_date": "2026-07-03"
+    },
+    {
+      "renewal_month": "2026-08",
+      "rate_percent": 31.9,
+      "tuik_release_date": "2026-08-03",
+      "source_url": "https://data.tuik.gov.tr/Bulten/Index?p=Tuketici-Fiyat-Endeksi-Temmuz-2026-58297"
+    },
+    {
+      "renewal_month": "2026-09",
+      "rate_percent": 31.79,
+      "tuik_release_date": "2026-09-03",
+      "source_url": "https://data.tuik.gov.tr/Bulten/Index?p=Tuketici-Fiyat-Endeksi-Agustos-2026"
+    },
+    {
+      "renewal_month": "2026-10",
+      "rate_percent": 31.49,
+      "tuik_release_date": "2026-10-05",
+      "source_url": "https://veriportali.tuik.gov.tr/en/press/58298/metadata"
+    },
+    {
+      "renewal_month": "2026-11",
+      "rate_percent": 31.23,
+      "tuik_release_date": "2026-11-03",
+      "source_url": "https://veriportali.tuik.gov.tr/tr/press/58291/metadata"
+    },
+    {
+      "renewal_month": "2026-12",
+      "rate_percent": 31.13,
+      "tuik_release_date": "2026-12-03",
+      "source_url": "https://www.istib.org.tr/Assets/raporpdf/5b5e21b3-be2c-49c9-a08a-3e253543dddd.pdf"
+    }
+  ]
+}
